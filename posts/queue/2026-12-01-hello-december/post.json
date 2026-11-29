@@ -1,0 +1,41 @@
+{
+  "publish_at": "2026-12-01T12:30:00+01:00",
+  "pillar": "Productivity",
+  "caption": "Hello December. This year I want it to feel slow, not stuffed. ☕\n\nSo I made myself four gentle rules for the month. Nothing strict, just a little structure so the good things don't get crowded out.\n\nWhich one would you keep? Save this for when the month gets busy.\n\n#hellodecember #slowliving #productivity #intentionalliving #decembergoals #worklifebalance #selfcare\n\n✦ AI-generated creator",
+  "slides": [
+    {
+      "type": "photo",
+      "image": "assets/photos/coffee-morning.jpg",
+      "title": "Four gentle rules for December"
+    },
+    {
+      "type": "text",
+      "number": "01",
+      "heading": "One free evening a week",
+      "body": "No plans, no screens if I can help it. It goes in the calendar first, before anything else."
+    },
+    {
+      "type": "text",
+      "number": "02",
+      "heading": "Pick a done-for-the-year date",
+      "body": "The day work stops. Everything that doesn't fit before it moves to January, guilt-free."
+    },
+    {
+      "type": "text",
+      "number": "03",
+      "heading": "No new projects",
+      "body": "December is for finishing and resting. New ideas go on a list for January."
+    },
+    {
+      "type": "text",
+      "number": "04",
+      "heading": "Say yes to the small joys",
+      "body": "The walk in the cold, the candle at breakfast, the film on a Tuesday. They count."
+    },
+    {
+      "type": "cta",
+      "title": "Save this for a busy day",
+      "body": "A slow December is a choice. Make it early."
+    }
+  ]
+}

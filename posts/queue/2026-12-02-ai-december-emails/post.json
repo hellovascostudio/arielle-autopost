@@ -1,0 +1,47 @@
+{
+  "publish_at": "2026-12-02T18:30:00+01:00",
+  "pillar": "AI",
+  "caption": "December is full of small emails nobody wants to write. I let AI do the first draft.\n\nThese are the four I hand to my AI assistant every year. I always edit them so they sound like me, but I never start from a blank page anymore.\n\nWhich email do you put off the longest? Save this for your December admin hour.\n\n#aitools #aiprompts #solopreneur #womeninbusiness #smallbusiness #productivity #emailtips\n\n✦ AI-generated creator",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "AI · Business",
+      "title": "4 December emails I let AI draft",
+      "subtitle": "I edit every one. I just don't start from zero."
+    },
+    {
+      "type": "text",
+      "number": "01",
+      "heading": "The holiday out-of-office",
+      "body": "\"Write a warm, short out-of-office for my small business. I'm away from [date] to [date]. Tell people when I'll reply.\""
+    },
+    {
+      "type": "text",
+      "number": "02",
+      "heading": "The client thank-you",
+      "body": "\"Help me write a personal thank-you to a client. Here's what we did together this year: [notes]. No sales pitch.\""
+    },
+    {
+      "type": "text",
+      "number": "03",
+      "heading": "The gentle invoice reminder",
+      "body": "\"Draft a friendly reminder for an open invoice before the holidays. Polite, clear, no pressure.\""
+    },
+    {
+      "type": "text",
+      "number": "04",
+      "heading": "The January heads-up",
+      "body": "\"Write a short note telling clients about my January availability and prices. Calm and confident.\""
+    },
+    {
+      "type": "quote",
+      "quote": "Let AI write the first draft. You add the warmth.",
+      "author": "Arielle"
+    },
+    {
+      "type": "cta",
+      "title": "Save this for your admin hour",
+      "body": "Follow for calm, practical ways to use AI in a small business."
+    }
+  ]
+}
