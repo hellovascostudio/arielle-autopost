@@ -1,0 +1,41 @@
+{
+  "publish_at": "2026-12-04T18:30:00+01:00",
+  "pillar": "Travel",
+  "caption": "My favourite winter luxury: a train, a window seat and nowhere to be.\n\nFrom Amsterdam, a few lovely cities are only a short train ride away. No airport, no rush, just a book and a coffee on the way. These are the ones on my winter list.\n\nWhich would you choose for a cosy December weekend?\n\n#slowtravel #traintravel #wintertravel #weekendaway #citybreak #amsterdam #travelinspo\n\n✦ AI-generated creator",
+  "slides": [
+    {
+      "type": "photo",
+      "image": "assets/photos/sunset-coffee-walk.jpg",
+      "title": "Winter weekends by train"
+    },
+    {
+      "type": "text",
+      "number": "01",
+      "heading": "Antwerp",
+      "body": "Just over an hour away. Cosy cafés, beautiful shops and a station that feels like a cathedral."
+    },
+    {
+      "type": "text",
+      "number": "02",
+      "heading": "Cologne",
+      "body": "Under three hours. In December the city is full of Christmas markets and warm lights."
+    },
+    {
+      "type": "text",
+      "number": "03",
+      "heading": "Paris",
+      "body": "Around three and a half hours. Grey skies, long lunches and museums on a rainy afternoon."
+    },
+    {
+      "type": "text",
+      "number": "04",
+      "heading": "Pack light",
+      "body": "One soft bag, one warm coat, good shoes. The train is nicer when you're not wrestling a suitcase."
+    },
+    {
+      "type": "cta",
+      "title": "Save for your next weekend away",
+      "body": "Slow travel starts the moment you sit down."
+    }
+  ]
+}
