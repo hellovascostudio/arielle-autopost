@@ -1,0 +1,47 @@
+{
+  "publish_at": "2026-12-15T18:30:00+01:00",
+  "pillar": "AI",
+  "caption": "My favourite way to use AI in December: I let it interview me about my year.\n\nJournaling prompts never really worked for me. A conversation does. I open an AI assistant, paste the first prompt and simply answer honestly. It feels like talking to a calm friend who takes very good notes.\n\nOne small tip: leave out anything you wouldn't want stored, like client details or passwords.\n\nWould you try this? Save it for a quiet evening. 🤍\n\n#aiprompts #aitools #yearinreview #reflection #solopreneur #aiforbusiness #journaling\n\n✦ AI-generated creator",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "AI · Reflection",
+      "title": "Let AI interview you about your year",
+      "subtitle": "Four prompts for a quiet December evening."
+    },
+    {
+      "type": "text",
+      "number": "01",
+      "heading": "The interview",
+      "body": "\"Ask me ten questions about my year, one at a time. Wait for my answer before you ask the next one.\""
+    },
+    {
+      "type": "text",
+      "number": "02",
+      "heading": "The highlights",
+      "body": "\"From my answers, list the moments I sounded proudest of. Use my own words.\""
+    },
+    {
+      "type": "text",
+      "number": "03",
+      "heading": "The patterns",
+      "body": "\"What do you notice? What did I keep saying yes to that I didn't really enjoy?\""
+    },
+    {
+      "type": "text",
+      "number": "04",
+      "heading": "The word",
+      "body": "\"Suggest three words for next year based on what I said. I'll choose my own.\""
+    },
+    {
+      "type": "quote",
+      "quote": "AI asks the questions. The answers stay yours.",
+      "author": "Arielle"
+    },
+    {
+      "type": "cta",
+      "title": "Try it this week",
+      "body": "Save this for a quiet evening with a cup of tea."
+    }
+  ]
+}
