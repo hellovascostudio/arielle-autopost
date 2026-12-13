@@ -1,0 +1,41 @@
+{
+  "publish_at": "2026-12-14T12:30:00+01:00",
+  "pillar": "Business",
+  "caption": "Before I close my laptop for the holidays, I give my business one quiet afternoon of admin.\n\nNot a big review. Just the small things that make January feel lighter: last invoices out, receipts sorted, files backed up and three numbers written down while I still remember them.\n\nTwo hours, one coffee, done.\n\nSave this for your last workday of the year. ☕\n\n#solopreneur #smallbusiness #womeninbusiness #freelancelife #yearend #businesstips #worksmarter\n\n✦ AI-generated creator",
+  "slides": [
+    {
+      "type": "photo",
+      "image": "assets/photos/cafe-laptop-grey.jpg",
+      "title": "One quiet afternoon of year-end admin"
+    },
+    {
+      "type": "text",
+      "number": "01",
+      "heading": "Send the last invoices",
+      "body": "Everything you delivered this year goes out before the break. Finance teams slow down in the holidays too, so don't let it wait until January."
+    },
+    {
+      "type": "text",
+      "number": "02",
+      "heading": "Sort your receipts",
+      "body": "One folder per month, every file named the same way. Future you, and your accountant, will be grateful."
+    },
+    {
+      "type": "text",
+      "number": "03",
+      "heading": "Back up your files",
+      "body": "Contracts, invoices, client work. One extra copy somewhere safe takes ten minutes and saves a lot of worry."
+    },
+    {
+      "type": "text",
+      "number": "04",
+      "heading": "Write down three numbers",
+      "body": "What came in, what went out, and which client or product you enjoyed most. Just notes, no judgement."
+    },
+    {
+      "type": "cta",
+      "title": "Then close the laptop",
+      "body": "Follow for calm ways to run a business of your own."
+    }
+  ]
+}

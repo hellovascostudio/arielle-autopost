@@ -1,0 +1,40 @@
+{
+  "publish_at": "2026-12-18T18:30:00+01:00",
+  "pillar": "Productivity",
+  "caption": "Before my holiday starts, I write three lists. It takes twenty minutes and it lets my head actually switch off.\n\nDone, carry, drop. That's it.\n\nNo resolutions yet, no big plans for next year. Just a clear picture of where things stand, on paper instead of in my head.\n\nWhich list would be longest for you? Save this for your last workday.\n\n#productivity #planning #endoftheyear #mindfulwork #solopreneur #slowliving #worklifebalance\n\n✦ AI-generated creator",
+  "slides": [
+    {
+      "type": "photo",
+      "image": "assets/photos/window-sweater.jpg",
+      "title": "Three lists before the break"
+    },
+    {
+      "type": "text",
+      "number": "01",
+      "heading": "Done",
+      "body": "Everything you finished this year, big and small. You'll be surprised how long it gets."
+    },
+    {
+      "type": "text",
+      "number": "02",
+      "heading": "Carry",
+      "body": "What really continues in January. Write the very first step next to each one."
+    },
+    {
+      "type": "text",
+      "number": "03",
+      "heading": "Drop",
+      "body": "What you're quietly letting go of. Not failed, just no longer yours to carry."
+    },
+    {
+      "type": "quote",
+      "quote": "Close the year on paper, so your head can rest.",
+      "author": "Arielle"
+    },
+    {
+      "type": "cta",
+      "title": "Save this for your last workday",
+      "body": "Follow for calm routines and gentle planning."
+    }
+  ]
+}
